@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Maox Auth Android – Wireframe</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:13px/1.4 system-ui,sans-serif;background:#e4e4e4;color:#222;padding:32px}
+h1{font-size:28px;margin-bottom:4px}.sub{color:#666;margin-bottom:28px}
+h2{font-size:15px;margin:28px 0 12px;color:#444;text-transform:uppercase;letter-spacing:.06em}
+.row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.cap{font-weight:600;margin:0 0 8px 6px}
+.phone{width:280px;height:580px;background:#f6f6f6;border:7px solid #111;border-radius:36px;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 18px #0003}
+.phone:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:84px;height:20px;background:#111;border-radius:12px;z-index:5}
+.sb{height:34px;flex:none;font-size:10px;padding:10px 18px 0;color:#666}
+.body{flex:1;overflow:hidden;padding:6px 14px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.top .back{width:26px;height:26px;border-radius:50%;background:#fff;border:1px solid #ccc;text-align:center;line-height:24px;font-weight:400}
+.in{background:#fff;border:1px solid #ccc;border-radius:9px;padding:6px 10px;min-height:38px}
+.in small{display:block;color:#888;font-size:9px}.in span{color:#aaa}
+.btn{background:#777;color:#fff;border-radius:9px;padding:11px;text-align:center;font-weight:600}
+.btn.o{background:#fff;color:#444;border:1px solid #aaa}
+.link{text-align:center;color:#666;text-decoration:underline;font-size:12px}
+.card{background:#fff;border:1px solid #ddd;border-radius:11px;padding:10px;display:flex;gap:10px;align-items:center}
+.ico{width:36px;height:36px;border-radius:9px;background:#cfcfcf;flex:none}
+.ico.r{border-radius:50%}
+.card b{display:block}.card i{font-style:normal;color:#888;font-size:11px}
+.tag{margin-left:auto;font-size:10px;background:#e6e6e6;border-radius:8px;padding:2px 7px;color:#555;flex:none}
+.chips{display:flex;gap:6px;overflow:hidden;flex:none}
+.chip{padding:4px 11px;border-radius:14px;background:#e3e3e3;font-size:11px;white-space:nowrap;color:#555}
+.chip.on{background:#777;color:#fff}
+.nav{height:56px;flex:none;background:#fff;border-top:1px solid #ddd;display:flex;justify-content:space-around;align-items:center;font-size:10px;color:#888}
+.nav div{text-align:center}.nav div:before{content:"";display:block;width:20px;height:20px;border-radius:6px;background:#ccc;margin:0 auto 2px}
+.nav .on{color:#222;font-weight:600}.nav .on:before{background:#777}
+.fab{position:absolute;right:16px;bottom:72px;width:46px;height:46px;border-radius:50%;background:#777;color:#fff;font-size:24px;text-align:center;line-height:44px}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:22px 22px 0 0;padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:0 -4px 14px #0003}
+.dim{position:absolute;inset:0;background:#0005}
+.kv{display:flex;justify-content:space-between;padding:8px 2px;border-bottom:1px dashed #ccc}.kv span{color:#888}
+.stat{flex:1;background:#fff;border:1px solid #ddd;border-radius:11px;padding:9px}.stat b{font-size:20px;display:block}.stat span{color:#888;font-size:10px}
+.ctr{margin:auto;text-align:center;color:#666}
+.logo{width:64px;height:64px;border-radius:18px;background:#fff;margin:0 auto 10px;opacity:.9}
+.t{padding:2px 0 2px calc(var(--d,0)*16px);display:flex;gap:7px;align-items:center}.t:before{content:"";width:12px;height:12px;background:#bbb;border-radius:3px}
+.sw{width:34px;height:20px;border-radius:12px;background:#bbb;margin-left:auto;position:relative}.sw:after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff}
+.note{max-width:900px;color:#555;margin-top:6px}
+</style></head><body>
+<h1>Maox Auth – Android</h1>
+<div class="sub">Wireframe v0 · bám theo các trang web hiện có (auth, danh sách app, 10 tab chi tiết app, tài khoản) · màn nào chưa chốt nội dung chỉ để khung</div>
+
+<h2>1 · Đăng nhập</h2>
+<div class="row">
+<div><div class="cap">Splash</div><div class="phone" style="background:#777"><div class="sb"></div><div class="ctr" style="color:#fff"><div class="logo"></div><b style="font-size:20px">Maox Auth</b></div></div></div>
+
+<div><div class="cap">Đăng nhập</div><div class="phone"><div class="sb">9:41</div><div class="body" style="justify-content:center">
+<div class="logo" style="background:#ccc"></div><div style="text-align:center;font-weight:700;font-size:17px;margin-bottom:6px">Đăng nhập</div>
+<div class="in"><small>Email</small><span>email@maox.vn</span></div>
+<div class="in"><small>Mật khẩu</small><span>••••••••</span></div>
+<div class="link" style="text-align:right">Quên mật khẩu?</div>
+<div class="btn">Đăng nhập</div>
+<div class="link">Chưa có tài khoản? Đăng ký</div></div></div></div>
+
+<div><div class="cap">Đăng ký</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Đăng ký</div>
+<div class="in"><small>Họ và tên</small></div><div class="in"><small>Email</small></div>
+<div class="in"><small>Mật khẩu</small></div><div class="in"><small>Nhập lại mật khẩu</small></div>
+<div style="flex:1"></div><div class="btn">Tạo tài khoản</div><div class="link">Đã có tài khoản? Đăng nhập</div></div></div></div>
+
+<div><div class="cap">Quên mật khẩu</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Quên mật khẩu</div>
+<div style="color:#777;font-size:12px">Nhập email, chúng tôi gửi mã xác minh.</div>
+<div class="in"><small>Email</small></div><div class="btn">Gửi mã</div>
+<div style="border-top:1px dashed #bbb;margin:6px 0"></div>
+<div class="in"><small>Mã xác minh</small></div><div class="in"><small>Mật khẩu mới</small></div><div class="in"><small>Nhập lại mật khẩu mới</small></div>
+<div class="btn o">Đặt lại mật khẩu</div></div></div></div>
+</div>
+
+<h2>2 · Danh sách app</h2>
+<div class="row">
+<div><div class="cap">Tổng quan (danh sách app)</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top">Tổng quan</div>
+<div class="in"><span>Tìm ứng dụng</span></div>
+<div class="card"><div class="ico"></div><div><b>Tên app A</b><i>ma_app_a · 24 người dùng</i></div><div class="tag">Mở</div></div>
+<div class="card"><div class="ico"></div><div><b>Tên app B</b><i>ma_app_b · 8 người dùng</i></div><div class="tag">Đóng</div></div>
+<div class="card"><div class="ico"></div><div><b>Tên app C</b><i>ma_app_c · 51 người dùng</i></div><div class="tag">Mở</div></div>
+<div class="card"><div class="ico"></div><div><b>Tên app D</b><i>ma_app_d · 3 người dùng</i></div><div class="tag">Mở</div></div>
+</div><div class="fab">+</div><div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+
+<div><div class="cap">Danh sách trống</div><div class="phone"><div class="sb">9:41</div><div class="body"><div class="top">Tổng quan</div>
+<div class="ctr"><div class="logo" style="background:#ccc"></div>Chưa có ứng dụng nào<br><br><div class="btn" style="padding:9px 22px;display:inline-block">Tạo ứng dụng</div></div></div>
+<div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+
+<div><div class="cap">Tạo ứng dụng (bottom sheet)</div><div class="phone"><div class="sb">9:41</div><div class="body"><div class="top">Tổng quan</div><div class="card"><div class="ico"></div><b>Tên app A</b></div></div>
+<div class="dim"></div><div class="sheet"><b style="font-size:15px">Tạo ứng dụng</b>
+<div class="in"><small>Tên</small></div><div class="in"><small>Mã app (a-z, 0-9, _)</small></div>
+<div class="in"><small>Chế độ đăng ký</small>Mở ▾</div><div class="in"><small>Vai trò mặc định</small>▾</div>
+<div class="btn">Tạo ứng dụng</div></div></div></div>
+</div>
+
+<h2>3 · Chi tiết một app (10 tab, vuốt ngang)</h2>
+<div class="row">
+<div><div class="cap">Tổng quan</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Tên app A</div>
+<div class="chips"><div class="chip on">Tổng quan</div><div class="chip">Người dùng</div><div class="chip">Tài nguyên</div><div class="chip">Loại…</div></div>
+<div style="display:flex;gap:8px"><div class="stat"><b>24</b><span>Người dùng</span></div><div class="stat"><b>130</b><span>Tài nguyên</span></div></div>
+<div class="kv"><span>Mã app</span>ma_app_a</div><div class="kv"><span>Chế độ đăng ký</span>Mở</div><div class="kv"><span>Vai trò mặc định</span>viewer</div>
+</div><div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+
+<div><div class="cap">Người dùng</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Tên app A</div>
+<div class="chips"><div class="chip">Tổng quan</div><div class="chip on">Người dùng</div><div class="chip">Tài nguyên</div></div>
+<div class="in"><span>Tìm theo tên, email, vai trò</span></div>
+<div class="card"><div class="ico r"></div><div><b>Nguyễn Văn A</b><i>a@mail.com</i></div><div class="tag">admin</div></div>
+<div class="card"><div class="ico r"></div><div><b>Trần Thị B</b><i>b@mail.com</i></div><div class="tag">editor</div></div>
+<div class="card"><div class="ico r"></div><div><b>Lê Văn C</b><i>c@mail.com</i></div><div class="tag">viewer</div></div>
+</div><div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+
+<div><div class="cap">Tài nguyên (cây)</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Tên app A</div>
+<div class="chips"><div class="chip">Người dùng</div><div class="chip on">Tài nguyên</div><div class="chip">Loại…</div></div>
+<div class="in"><span>Tìm tài nguyên</span></div>
+<div class="t" style="--d:0">Nút gốc 1</div><div class="t" style="--d:1">Nút con 1.1</div><div class="t" style="--d:2">Nút 1.1.1</div><div class="t" style="--d:1">Nút con 1.2</div><div class="t" style="--d:0">Nút gốc 2</div><div class="t" style="--d:1">Nút con 2.1</div>
+<div style="color:#999;font-size:11px;margin-top:4px">Chỉ xem, không sửa/xoá (Core chỉ đọc)</div>
+</div><div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+
+<div><div class="cap">Phân quyền</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Tên app A</div>
+<div class="chips"><div class="chip">Loại…</div><div class="chip on">Phân quyền</div><div class="chip">Vai trò</div></div>
+<div class="in"><small>Người dùng</small>Chọn người dùng ▾</div>
+<div class="card"><div class="ico"></div><div><b>Vai trò toàn app</b><i>editor</i></div><div class="tag">Sửa</div></div>
+<div class="card"><div class="ico"></div><div><b>Nút con 1.1</b><i>admin</i></div><div class="tag">Sửa</div></div>
+<div class="btn o">+ Thêm quyền</div>
+</div><div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+
+<div><div class="cap">Vai trò / Chính sách / Nhật ký</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Tên app A</div>
+<div class="chips"><div class="chip">Phân quyền</div><div class="chip">Vai trò</div><div class="chip">Chính sách</div><div class="chip on">Nhật ký</div></div>
+<div class="kv"><div><b>Đăng nhập</b><br><span>a@mail.com</span></div><span>10:21</span></div>
+<div class="kv"><div><b>Đổi vai trò</b><br><span>b@mail.com</span></div><span>09:50</span></div>
+<div class="kv"><div><b>Tạo người dùng</b><br><span>c@mail.com</span></div><span>Hôm qua</span></div>
+<div style="color:#999;font-size:11px">Vai trò, Chính sách, Hệ thống, Manifest dùng cùng khung danh sách này</div>
+</div><div class="nav"><div class="on">Tổng quan</div><div>Tài khoản</div></div></div></div>
+</div>
+
+<h2>4 · Tài khoản</h2>
+<div class="row">
+<div><div class="cap">Tài khoản (Me)</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top">Tài khoản</div>
+<div class="card"><div class="ico r" style="width:48px;height:48px"></div><div><b>Nguyễn Văn A</b><i>a@mail.com</i></div></div>
+<div class="card">Hồ sơ<span class="tag">›</span></div><div class="card">Đổi mật khẩu<span class="tag">›</span></div>
+<div class="card">Thông báo (sắp có)<div class="sw"></div></div>
+<div style="flex:1"></div><div class="btn o">Đăng xuất</div>
+</div><div class="nav"><div>Tổng quan</div><div class="on">Tài khoản</div></div></div></div>
+
+<div><div class="cap">Hồ sơ</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Hồ sơ</div>
+<div class="in"><small>Họ và tên</small>Nguyễn Văn A</div><div class="in"><small>Email</small>a@mail.com</div>
+<div style="flex:1"></div><div class="btn">Lưu</div></div></div></div>
+
+<div><div class="cap">Đổi mật khẩu</div><div class="phone"><div class="sb">9:41</div><div class="body">
+<div class="top"><div class="back">‹</div>Đổi mật khẩu</div>
+<div class="in"><small>Mật khẩu hiện tại</small></div><div class="in"><small>Mật khẩu mới</small></div><div class="in"><small>Nhập lại mật khẩu mới</small></div>
+<div style="flex:1"></div><div class="btn">Cập nhật</div></div></div></div>
+</div>
+<p class="note"><br>Điều hướng: thanh dưới 2 mục (Tổng quan · Tài khoản). Trong một app, 10 tab là hàng chip vuốt ngang. Bản đầu nên làm trước nhóm 1, 2 và tài khoản; các tab quản trị làm sau.</p>
+</body></html>
